@@ -15,5 +15,4 @@ namespace Votaciones.Modelos.DTOs
         public string Password { get; set; }
     }
 
-
 }
